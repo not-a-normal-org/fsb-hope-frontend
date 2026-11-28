@@ -109,4 +109,4 @@ Sie brauchen Punkte in einem flexiblen Programm, das zum richtigen Partner über
 
 ## Tokio mit Punkten planen
 
-Wenn Tokio auf Ihrer Liste steht, starten Sie mit einem kostenlosen [Punkte-Check](/de/individual), und wir sehen uns an, was Sie bereits haben, und sagen Ihnen, was sich damit tatsächlich buchen lässt. Hier sehen Sie, [wie es funktioniert](/de/how-it-works) und was eine Suche [kostet](/de/pricing).
+Wenn Tokio auf Ihrer Liste steht, [starten Sie Ihre Flug-Anfrage](/de/individual), und wir sehen uns an, was Sie bereits haben, und sagen Ihnen, was sich damit tatsächlich buchen lässt. Hier sehen Sie, [wie es funktioniert](/de/how-it-works) und was eine Suche [kostet](/de/pricing).

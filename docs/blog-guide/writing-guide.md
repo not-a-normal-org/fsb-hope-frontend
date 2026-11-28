@@ -49,7 +49,7 @@ Every post follows this shape, which the answer-first and FAQ structured-data se
 6. **`## Frequently asked questions`** with 4 `###` questions, phrased the way people actually ask
    them. **Each answer is exactly one self-contained paragraph.** The FAQPage JSON-LD takes every
    paragraph after a `###` until the next heading as the answer.
-7. **Closing CTA under its own `## ` heading** (for example "Start with a free points audit").
+7. **Closing CTA under its own `## ` heading** (for example "Start your flight request").
    Never put a paragraph after the last FAQ answer without a heading first, or it leaks into that
    answer's structured data. That happened in four posts until PR #69.
 
@@ -60,8 +60,10 @@ Every post follows this shape, which the answer-first and FAQ structured-data se
 - **Internal:** the pillar ([how to fly free with credit card points](/blog/how-to-fly-for-free-with-credit-card-points)),
   2–4 sibling posts where they genuinely help, and at least one product page. Descriptive anchor
   text only, never "click here". Only link slugs that exist in `ORDER`.
-- **Main CTA:** "Get a free points audit" / "start with a free points audit", linking to
-  [`/individual`](/individual). Keep "free" mostly to this CTA.
+- **Main CTA:** "Start your flight request" / "start your flight request" (German: "Flug-Anfrage
+  starten" / "starten Sie Ihre Flug-Anfrage"), linking to [`/individual`](/individual), the same words
+  as the site's own button. The free points audit was retired in October 2026 (PR #83): never offer
+  it, and don't call the request "free", since a booking carries a refundable deposit.
 - **External:** sparingly. Use primary sources (program or issuer pages, press releases) when a
   claim needs one.
 

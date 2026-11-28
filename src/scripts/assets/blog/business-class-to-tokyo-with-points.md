@@ -109,4 +109,4 @@ You need points in a flexible program that transfers to the right partner. Amex 
 
 ## Planning Tokyo on points
 
-If Tokyo is on your list, start with a free [points audit](/individual), and we will look at what you already have and tell you what it can actually book. Here is [how it works](/how-it-works), and what a search [costs](/pricing).
+If Tokyo is on your list, [start your flight request](/individual), and we will look at what you already have and tell you what it can actually book. Here is [how it works](/how-it-works), and what a search [costs](/pricing).

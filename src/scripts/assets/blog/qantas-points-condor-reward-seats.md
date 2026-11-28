@@ -92,7 +92,7 @@ None of these are reasons to skip Condor. They are reasons to check the whole pi
 
 Holding all of that at once is the actual work: confirming a Condor seat is bookable and not phantom, reading the full points-plus-cash price, knowing which of your US card balances feeds Qantas and at what ratio, and sequencing the transfer so points move once, in the right direction, against a seat that is really there. Miss one step and a good-value redemption turns into stranded points.
 
-That is the job a real person does at [Saver Miles](/how-it-works). A specialist searches the space by hand, confirms the Condor award is live, checks the surcharge and the transfer ratio for the cards you actually hold, and tells you exactly what to move and when. No algorithm guessing, a person who has done this before. If you are sitting on transferable points and want to know whether a Condor seat is worth it for your trip, [start with a free points audit](/individual), or see what a search costs on our [pricing page](/pricing).
+That is the job a real person does at [Saver Miles](/how-it-works). A specialist searches the space by hand, confirms the Condor award is live, checks the surcharge and the transfer ratio for the cards you actually hold, and tells you exactly what to move and when. No algorithm guessing, a person who has done this before. If you are sitting on transferable points and want to know whether a Condor seat is worth it for your trip, [start your flight request](/individual), or see what a search costs on our [pricing page](/pricing).
 
 ## Frequently asked questions
 
@@ -114,4 +114,4 @@ Transferring points before the seat is confirmed. Award space on a new partner c
 
 ## Is Condor the best use of your points?
 
-If you are holding points and want a person to tell you whether a Condor redemption is genuinely the best use of them, [start a free points audit](/individual) and a specialist will look at your balances and your route.
+If you are holding points and want a person to tell you whether a Condor redemption is genuinely the best use of them, [start your flight request](/individual) and a specialist will look at your balances and your route.

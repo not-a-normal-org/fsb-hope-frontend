@@ -104,4 +104,4 @@ A solo search checks a few programs, on a few dates, once. A specialist checks t
 
 Every seat we find is checked by a real person and handed to you as a bookable itinerary with the exact point cost, not an algorithm's guess. That is the whole point of doing it by hand.
 
-If you are planning a family trip up front, start with a free [points audit](/individual). We will look at what everyone in the household holds, tell you honestly what it can reach, and show the routes worth targeting. You can also see [how it works](/how-it-works) and what a full search [costs](/pricing).
+If you are planning a family trip up front, [start your flight request](/individual). Tell us who is flying and what everyone in the household holds; we will tell you honestly what it can reach, and show the routes worth targeting. You can also see [how it works](/how-it-works) and what a full search [costs](/pricing).

@@ -34,7 +34,7 @@ Primary keywords are inferred from each post's `TITLE`, `META_TITLE` and body sc
 
 **Gaps this map shows:**
 - **Nothing covers the portal path.** No post explains booking through Chase Travel, Amex Travel, Capital One Travel, Citi Travel or Bilt Travel, or how to choose between that and a transfer.
-- **Nothing starts from a balance** ("I have 150k points, now what?"). This is the question the free points audit answers.
+- **Nothing starts from a balance** ("I have 150k points, now what?"). This is the question a flight request answers. (The free points audit this doc was written around was retired in October 2026.)
 - **Booking rules have no posts of their own:** booking for someone else, cancellations and redeposits, stopovers.
 - **Trip tactics show up only as one-line mentions:** positioning flights, last-minute space, release dates.
 
@@ -69,7 +69,7 @@ The ranking weighs demand, how useful the human-specialist angle really is, how 
 - **Intent:** Informational and planning, starting from a balance.
 - **Demand: High.** GA `what to do with amex points` returns 100k, 200k and 300k variants plus "before cancelling" and "reddit". GA `100k chase points` returns "value", "to dollars" and "reddit". Reddit: https://www.reddit.com/r/ChaseSapphire/comments/1ljnn01/are_chase_points_worth_saving_anymore , https://www.reddit.com/r/awardtravel/comments/1c7dbys/what_is_the_best_way_to_spend_redeem_amex_points
 - **Who covers it:** The Points Guy (https://thepointsguy.com/loyalty-programs/best-ways-to-use-100k-ultimate-rewards-points/), Upgraded Points (https://upgradedpoints.com/credit-cards/best-ways-to-use-100000-chase-ultimate-rewards/), Travel on Points on 200K Amex (https://travel-on-points.com/best-ways-to-redeem-200k-amex-points). All are listicles of 19–21 sweet spots, not a way to choose among them.
-- **Our angle:** A list of 21 sweet spots is not a plan. A specialist turns one balance into one bookable trip from your home airport on your dates. This is the free points audit, written out as an article.
+- **Our angle:** A list of 21 sweet spots is not a plan. A specialist turns one balance into one bookable trip from your home airport on your dates. This is the flight request, written out as an article.
 - **Overlap check:** The closest post is the pillar. It is a process guide, and its FAQ "How many points do I need?" answers the reverse question. This post starts from the balance. Don't re-teach the valuation math; link to the pillar for it.
 - **Internal links:** pillar; `transfer-partners-explained-guide`; `business-class-to-tokyo-with-points`; `book-premium-seats-for-family-with-points`; product page `/individual`.
 - **Evergreen or news:** Evergreen. Example award prices need a refresh each quarter.
@@ -320,7 +320,7 @@ The ranking weighs demand, how useful the human-specialist angle really is, how 
    Restate the golden rule and link `phantom-award-space-why-seats-vanish`.
 6. **Where a specialist comes in.** Say it plainly: we price both paths for your exact flight, and if the portal wins, we tell you to use it. Link `/how-it-works`.
 7. **Frequently asked questions.** Four H3s (below). Each answer is exactly one paragraph.
-8. **Start with a free points audit.** The closing CTA under its own H2, linking `/individual`.
+8. **Start your flight request.** The closing CTA under its own H2, linking `/individual`.
 
 ### FAQ (phrased the way people ask)
 

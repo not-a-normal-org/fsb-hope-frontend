@@ -104,4 +104,4 @@ Eine Solo-Suche prüft einmal ein paar Programme an ein paar Daten. Ein Speziali
 
 Jeder Platz, den wir finden, wird von einem echten Menschen geprüft und Ihnen als buchbare Reiseroute mit dem genauen Punktepreis übergeben, nicht als Schätzung eines Algorithmus. Genau darum geht es, wenn man es von Hand macht.
 
-Wenn Sie eine Familienreise in der Premium-Kabine planen, beginnen Sie mit einem kostenlosen [Punkte-Check](/de/individual). Wir sehen uns an, welche Punkte alle im Haushalt haben, sagen Ihnen ehrlich, was damit erreichbar ist, und zeigen die Strecken, die sich lohnen. Sie können sich auch ansehen, [wie es funktioniert](/de/how-it-works) und was eine vollständige Suche [kostet](/de/pricing).
+Wenn Sie eine Familienreise in der Premium-Kabine planen, [starten Sie Ihre Flug-Anfrage](/de/individual). Sagen Sie uns, wer fliegt und welche Punkte alle im Haushalt haben; wir sagen Ihnen ehrlich, was damit erreichbar ist, und zeigen die Strecken, die sich lohnen. Sie können sich auch ansehen, [wie es funktioniert](/de/how-it-works) und was eine vollständige Suche [kostet](/de/pricing).

@@ -96,6 +96,6 @@ Nein. Weil sich Transfers nicht rückgängig machen lassen und manche Tage brauc
 
 ## Lassen Sie einen Menschen nachsehen
 
-Wenn Sie gegen die Wand „keine Prämienplätze verfügbar“ gelaufen sind oder einfach wissen möchten, ob Ihre Punkte das leisten können, was Sie sich erhoffen, beginnen Sie mit einem kostenlosen Punkte-Check. Nennen Sie uns die Reise und Ihre Guthaben. Ein Spezialist durchsucht Prämienplätze von Hand in über 30 Programmen und meldet sich mit dem, was buchbar ist, zum echten Punktepreis, oder mit der klaren Antwort, dass es das nicht ist.
+Wenn Sie gegen die Wand „keine Prämienplätze verfügbar“ gelaufen sind oder einfach wissen möchten, ob Ihre Punkte das leisten können, was Sie sich erhoffen, starten Sie eine Flug-Anfrage. Nennen Sie uns die Reise und Ihre Guthaben. Ein Spezialist durchsucht Prämienplätze von Hand in über 30 Programmen und meldet sich mit dem, was buchbar ist, zum echten Punktepreis, oder mit der klaren Antwort, dass es das nicht ist.
 
-Für die Buchungshilfe fällt eine kleine Anzahlung an, und wenn wir nichts finden, das sich zu buchen lohnt, wird diese Anzahlung erstattet. Lesen Sie [So funktioniert’s](/de/how-it-works), sehen Sie sich die [Preise](/de/pricing) an oder [starten Sie einen kostenlosen Punkte-Check](/de/individual).
+Für die Buchungshilfe fällt eine kleine Anzahlung an, und wenn wir nichts finden, das sich zu buchen lohnt, wird diese Anzahlung erstattet. Lesen Sie [So funktioniert’s](/de/how-it-works), sehen Sie sich die [Preise](/de/pricing) an oder [starten Sie Ihre Flug-Anfrage](/de/individual).

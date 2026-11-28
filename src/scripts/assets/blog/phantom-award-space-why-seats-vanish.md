@@ -105,6 +105,6 @@ Airlines reprice award inventory continuously, pulling seats back when paid dema
 
 No. The tools do useful work: they scan far more routes and dates than a person could by hand and surface leads worth chasing. What they cannot do is guarantee that a displayed seat is live in the specific program you hold, because they are reading a schedule of refreshed caches, not the airline's real-time booking engine. The reliable model is to use the tool to find candidates and a person to verify them before points move.
 
-## Start with a free points audit
+## Start your flight request
 
-If you're sitting on transferable points and a trip in mind, a [free points audit](/individual) is the place to begin. A specialist reviews what you hold, what it can realistically book, and where phantom space is most likely to trip you up, before a single point moves. No algorithm's best guess. A real person, checking the seat by hand.
+If you're sitting on transferable points and a trip in mind, a [flight request](/individual) is the place to begin. A specialist reviews what you hold, what it can realistically book, and where phantom space is most likely to trip you up, before a single point moves. No algorithm's best guess. A real person, checking the seat by hand.

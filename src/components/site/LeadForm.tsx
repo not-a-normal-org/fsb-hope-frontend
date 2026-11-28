@@ -54,7 +54,8 @@ const API_ERRORS = {
 
 /**
  * Multi-step lead-capture form (docs/plans/02) — the reusable body shared by the
- * `LeadModal` popup and the standalone `/audit` page. Two flows behind one `type`:
+ * `LeadModal` popup and the inline `LeadCta`. (`/audit` was retired; it now redirects
+ * to `/individual`.) Two flows behind one `type`:
  *  - individual: trip (route/nearby airports/trip type/dates/flexibility) → travelers → points → contact
  *  - business:   spend → team's routes → points/budget → callback
  * Posts to /api/leads (typed columns + the rest in leads.details jsonb), which

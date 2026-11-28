@@ -105,6 +105,6 @@ Airlines bepreisen ihr Prämienkontingent laufend neu und ziehen Plätze zurück
 
 Nein. Die Tools leisten nützliche Arbeit: Sie durchsuchen weit mehr Strecken und Termine, als ein Mensch von Hand schaffen könnte, und liefern Hinweise, denen es sich nachzugehen lohnt. Was sie nicht können, ist zusichern, dass ein angezeigter Platz in genau dem Programm live ist, in dem Sie Punkte halten, denn sie lesen nach Zeitplan aktualisierte Caches, nicht das Echtzeit-Buchungssystem der Airline. Das verlässliche Modell lautet: Das Tool findet Kandidaten, und ein Mensch prüft sie, bevor Punkte bewegt werden.
 
-## Beginnen Sie mit einem kostenlosen Punkte-Check
+## Flug-Anfrage starten
 
-Wenn Sie übertragbare Punkte besitzen und eine Reise im Kopf haben, ist ein [kostenloser Punkte-Check](/de/individual) der richtige Anfang. Ein Spezialist prüft, was Sie besitzen, was sich damit realistisch buchen lässt und wo Phantomverfügbarkeit Sie am ehesten ausbremsen könnte, bevor auch nur ein Punkt bewegt wird. Keine bloße Vermutung eines Algorithmus. Ein echter Mensch, der den Platz von Hand prüft.
+Wenn Sie übertragbare Punkte besitzen und eine Reise im Kopf haben, ist eine [Flug-Anfrage](/de/individual) der richtige Anfang. Ein Spezialist prüft, was Sie besitzen, was sich damit realistisch buchen lässt und wo Phantomverfügbarkeit Sie am ehesten ausbremsen könnte, bevor auch nur ein Punkt bewegt wird. Keine bloße Vermutung eines Algorithmus. Ein echter Mensch, der den Platz von Hand prüft.

@@ -135,4 +135,4 @@ Sometimes, genuinely. Cashback is about one cent per point with zero effort. Awa
 
 And if that is more homework than you want to take on, that is exactly what we are for. We check award space by hand: a real person working the programs that actually price your route, rather than an algorithm handing back whatever a cache last saw. It is slower. It finds seats the tools miss. And when a route looks empty, [what a specialist does when there is no award space](/blog/no-award-space-what-a-specialist-does) is precisely where hand-searching earns its keep.
 
-[Get a free points audit](/individual): tell us what you are holding and where you want to go, and we will tell you what it can actually buy. Or read [how it works](/how-it-works) first.
+[Start your flight request](/individual): tell us what you are holding and where you want to go, and we will tell you what it can actually buy. Or read [how it works](/how-it-works) first.

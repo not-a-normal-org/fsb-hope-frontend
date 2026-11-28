@@ -111,4 +111,4 @@ There isn't one. The best partner is whichever program prices your specific rout
 
 ## Transfer once, in the right direction
 
-If you're holding transferable points and unsure how to use them without wasting them, [start with a free points audit](/individual). A specialist will look at your balances and tell you what they're genuinely worth.
+If you're holding transferable points and unsure how to use them without wasting them, [start your flight request](/individual) with the trip you have in mind. A specialist will look at your balances and tell you what they're genuinely worth.
