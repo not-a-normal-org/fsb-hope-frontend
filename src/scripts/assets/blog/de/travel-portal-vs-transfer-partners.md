@@ -105,6 +105,6 @@ Das kann es. Points Boost erhöht den Wert von Chase-Punkten für ausgewählte, 
 
 Viele Punktesammler betrachten etwa 1 Cent pro Punkt als Untergrenze, weil die meisten Reiseportale der Banken das ohne jeden Aufwand zahlen. Alles, was spürbar darüber liegt, ist eine gute Einlösung, und Prämien für Premium-Kabinen auf der Langstrecke sind der Bereich, in dem typischerweise Werte von mehreren Cent pro Punkt auftauchen. Der richtige Maßstab ist immer die beste alternative Verwendung derselben Punkte.
 
-## Starten Sie mit einem kostenlosen Punkte-Check
+## Flug-Anfrage starten
 
-Wenn Sie übertragbare Punkte haben und eine Reise im Kopf, kann ein Spezialist beide Wege für Sie durchrechnen. Starten Sie mit einem [kostenlosen Punkte-Check](/de/individual): Sagen Sie uns, was Sie haben und wohin Sie möchten, und wir sagen Ihnen, ob das Portal oder ein Transfer Sie günstiger ans Ziel bringt, bevor auch nur ein Punkt bewegt wird.
+Wenn Sie übertragbare Punkte haben und eine Reise im Kopf, kann ein Spezialist beide Wege für Sie durchrechnen. [Starten Sie Ihre Flug-Anfrage](/de/individual): Sagen Sie uns, was Sie haben und wohin Sie möchten, und wir sagen Ihnen, ob das Portal oder ein Transfer Sie günstiger ans Ziel bringt, bevor auch nur ein Punkt bewegt wird.

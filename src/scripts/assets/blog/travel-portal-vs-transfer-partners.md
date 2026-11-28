@@ -105,6 +105,6 @@ It can be. Points Boost raises the value of Chase points on select, rotating fli
 
 Many points travelers treat about 1 cent per point as the floor, because that's what most bank travel portals pay without any effort. Anything meaningfully above that is a good redemption, and long-haul premium cabin awards are where values of several cents per point tend to appear. The right benchmark is always the best alternative use of the same points.
 
-## Start with a free points audit
+## Start your flight request
 
-If you're holding transferable points and a trip in mind, a specialist can run both paths for you. Start with a [free points audit](/individual): tell us what you hold and where you want to go, and we'll tell you whether the portal or a transfer gets you there for less, before a single point moves.
+If you're holding transferable points and a trip in mind, a specialist can run both paths for you. [Start your flight request](/individual): tell us what you hold and where you want to go, and we'll tell you whether the portal or a transfer gets you there for less, before a single point moves.

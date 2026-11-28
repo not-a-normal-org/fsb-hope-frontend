@@ -92,7 +92,7 @@ Nichts davon ist ein Grund, Condor auszulassen. Es sind Gründe, vor der Buchung
 
 All das gleichzeitig im Blick zu behalten, ist die eigentliche Arbeit: bestätigen, dass ein Condor-Platz buchbar und kein Phantomplatz ist, den vollständigen Preis aus Punkten und Bargeld lesen, wissen, welches Ihrer US-Kartenguthaben in welchem Verhältnis zu Qantas überträgt, und die Übertragung so planen, dass die Punkte einmal und in die richtige Richtung fließen, für einen Platz, den es wirklich gibt. Ein Schritt daneben, und aus einer guten Einlösung werden festsitzende Punkte.
 
-Genau das erledigt bei [Saver Miles](/de/how-it-works) ein echter Mensch. Ein Spezialist durchsucht die Verfügbarkeit von Hand, bestätigt, dass der Condor-Prämienflug buchbar ist, prüft Zuschlag und Transferverhältnis für die Karten, die Sie tatsächlich haben, und sagt Ihnen genau, was Sie wann übertragen sollen. Kein Algorithmus, der rät, sondern ein Mensch, der das schon gemacht hat. Wenn Sie übertragbare Punkte haben und wissen möchten, ob sich ein Condor-Platz für Ihre Reise lohnt, [starten Sie mit einem kostenlosen Punkte-Check](/de/individual) oder sehen Sie auf unserer [Preisseite](/de/pricing), was eine Suche kostet.
+Genau das erledigt bei [Saver Miles](/de/how-it-works) ein echter Mensch. Ein Spezialist durchsucht die Verfügbarkeit von Hand, bestätigt, dass der Condor-Prämienflug buchbar ist, prüft Zuschlag und Transferverhältnis für die Karten, die Sie tatsächlich haben, und sagt Ihnen genau, was Sie wann übertragen sollen. Kein Algorithmus, der rät, sondern ein Mensch, der das schon gemacht hat. Wenn Sie übertragbare Punkte haben und wissen möchten, ob sich ein Condor-Platz für Ihre Reise lohnt, [starten Sie Ihre Flug-Anfrage](/de/individual) oder sehen Sie auf unserer [Preisseite](/de/pricing), was eine Suche kostet.
 
 ## Häufig gestellte Fragen
 
@@ -114,4 +114,4 @@ Punkte zu übertragen, bevor der Platz bestätigt ist. Prämienverfügbarkeit be
 
 ## Ist Condor die beste Verwendung Ihrer Punkte?
 
-Wenn Sie Punkte haben und von einem Menschen wissen möchten, ob eine Condor-Einlösung wirklich deren beste Verwendung ist, [starten Sie einen kostenlosen Punkte-Check](/de/individual), und ein Spezialist sieht sich Ihre Guthaben und Ihre Strecke an.
+Wenn Sie Punkte haben und von einem Menschen wissen möchten, ob eine Condor-Einlösung wirklich deren beste Verwendung ist, [starten Sie Ihre Flug-Anfrage](/de/individual), und ein Spezialist sieht sich Ihre Guthaben und Ihre Strecke an.

@@ -96,6 +96,6 @@ No. Because transfers can't be undone and some take days to land, moving points 
 
 ## Have a person actually look
 
-If you have hit a "no award space" wall, or you just want to know whether your points can do what you're hoping, start with a free points audit. Tell us the trip and the balances; a specialist searches award space by hand across more than 30 programs and comes back with what is bookable, at the real point cost, or a straight answer that it isn't.
+If you have hit a "no award space" wall, or you just want to know whether your points can do what you're hoping, start a flight request. Tell us the trip and the balances; a specialist searches award space by hand across more than 30 programs and comes back with what is bookable, at the real point cost, or a straight answer that it isn't.
 
-Booking help carries a small deposit, and if we can't find something worth booking, that deposit is refunded. See [how it works](/how-it-works), review [pricing](/pricing), or [start a free audit](/individual).
+Booking help carries a small deposit, and if we can't find something worth booking, that deposit is refunded. See [how it works](/how-it-works), review [pricing](/pricing), or [start your flight request](/individual).

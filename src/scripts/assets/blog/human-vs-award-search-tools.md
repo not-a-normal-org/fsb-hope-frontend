@@ -22,8 +22,8 @@ But finding *availability* and holding a *ticket* are two different things. The 
 
 Automated award search is fast, broad, and improving. Used well, these tools save hours, and each has a genuine strength worth understanding on its own terms.
 
-- **[Seats.aero](https://thepointsguy.com/travel/seats-aero/)** scans a wide date range across roughly fifteen programs in one pass, with strong filters for date, origin and point cost, and a long forward search window for hard-to-find premium seats. Its calendar view is well suited to travelers whose dates are flexible and who want to see, at a glance, where cheap space clusters across a whole month.
-- **[Point.me](https://thepointsparty.com/articles/best-award-search-engines)** covers 30+ loyalty programs and pairs results with clear transfer instructions, which makes it approachable for people newer to award travel. Telling you *which* currency to move, and in what ratio, is the step beginners most often stumble on, and Point.me does that legwork on the page.
+- [Seats.aero](https://thepointsguy.com/travel/seats-aero/) scans a wide date range across roughly fifteen programs in one pass, with strong filters for date, origin and point cost, and a long forward search window for hard-to-find premium seats. Its calendar view is well suited to travelers whose dates are flexible and who want to see, at a glance, where cheap space clusters across a whole month.
+- [Point.me](https://thepointsparty.com/articles/best-award-search-engines) covers 30+ loyalty programs and pairs results with clear transfer instructions, which makes it approachable for people newer to award travel. Telling you *which* currency to move, and in what ratio, is the step beginners most often stumble on, and Point.me does that legwork on the page.
 - **Roame** is known for a clean interface and a discovery view that surfaces recently found space, a good way to notice a route you had not thought to search.
 - **ExpertFlyer** reads real airline inventory classes and sets availability alerts, useful for confirming whether a seat is genuinely open rather than merely cached. For anyone who wants to see the raw fare buckets an airline is releasing, it is the closest a consumer tool gets to the airline's own screen.
 - **Google Flights with the Points Path extension** overlays approximate point pricing onto ordinary cash-flight search, a low-friction way to spot when points might beat cash inside a tool people already use for revenue tickets.
@@ -104,4 +104,4 @@ None of this is a knock on the software. Seats.aero, Point.me, Roame, ExpertFlye
 
 At Saver Miles, a real specialist does that closing work by hand across 30+ programs: no algorithm handing you a result, a person confirming it. See [how it works](/how-it-works), and if you want ongoing coverage of a route, our [alerts](/alerts) watch for space.
 
-If you have a trip in mind and points you are not sure how to use, start with a free [points audit](/individual). A person will look at what you have and tell you, plainly, what it can do.
+If you have a trip in mind and points you are not sure how to use, [start your flight request](/individual). A person will look at what you have and tell you, plainly, what it can do.

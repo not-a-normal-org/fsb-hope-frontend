@@ -135,4 +135,4 @@ Manchmal wirklich. Cashback bringt etwa einen Cent pro Punkt ohne jeden Aufwand.
 
 Und wenn Ihnen das zu viel Hausaufgabe ist, genau dafür gibt es uns. Wir prüfen Prämienplätze von Hand: ein echter Mensch, der die Programme durcharbeitet, die Ihre Strecke tatsächlich bepreisen, statt eines Algorithmus, der zurückgibt, was ein Cache zuletzt gesehen hat. Das ist langsamer. Es findet Plätze, die die Tools übersehen. Und wenn eine Strecke leer aussieht, ist [was ein Spezialist tut, wenn es keine Prämienplätze gibt](/de/blog/no-award-space-what-a-specialist-does) genau der Punkt, an dem sich die Suche von Hand bezahlt macht.
 
-[Kostenlosen Punkte-Check anfordern](/de/individual): Sagen Sie uns, welche Punkte Sie haben und wohin Sie möchten, und wir sagen Ihnen, was Sie damit tatsächlich bekommen. Oder lesen Sie zuerst, [wie es funktioniert](/de/how-it-works).
+[Flug-Anfrage starten](/de/individual): Sagen Sie uns, welche Punkte Sie haben und wohin Sie möchten, und wir sagen Ihnen, was Sie damit tatsächlich bekommen. Oder lesen Sie zuerst, [wie es funktioniert](/de/how-it-works).

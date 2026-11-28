@@ -111,4 +111,4 @@ Den einen gibt es nicht. Der beste Partner ist das Programm, das Ihre konkrete S
 
 ## Einmal übertragen, in die richtige Richtung
 
-Wenn Sie übertragbare Punkte haben und nicht sicher sind, wie Sie sie nutzen, ohne sie zu verschwenden, [starten Sie mit einem kostenlosen Punkte-Check](/de/individual). Ein Spezialist sieht sich Ihre Punktestände an und sagt Ihnen, was sie wirklich wert sind.
+Wenn Sie übertragbare Punkte haben und nicht sicher sind, wie Sie sie nutzen, ohne sie zu verschwenden, [starten Sie Ihre Flug-Anfrage](/de/individual) mit der Reise, die Sie im Kopf haben. Ein Spezialist sieht sich Ihre Punktestände an und sagt Ihnen, was sie wirklich wert sind.
