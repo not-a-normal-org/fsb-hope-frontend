@@ -37,7 +37,7 @@ Nach dem 1. Januar ist damit ein Ultimate Rewards Guthaben in einem Reserve-Kont
 
 Übertragen Sie Ihre Punkte vor dem Stichtag. Das ist nicht falsch. Ein Verhältnis von 4:3 kostet tatsächlich 25 Prozent jedes Punktes, der nach der Frist bewegt wird, und wenn Sie sicher sind, dass Sie Hyatt-Punkte nutzen werden, ist ein Transfer zu 1:1 geschenktes Geld, solange er möglich ist.
 
-Das Problem liegt im Wort *sicher*, und darin, dass ein Transfer nicht rückgängig gemacht werden kann. Unser [Leitfaden zu Transferpartnern](/blog/transfer-partners-explained-guide) nennt die Regel, auf der die ganze Praxis beruht: Bestätigen Sie, was Sie buchen, bevor Sie etwas bewegen, denn Punkte, die im falschen Programm landen, kommen nicht zurück. Eine Frist setzt diese Regel nicht außer Kraft. Sie lässt es nur so wirken.
+Das Problem liegt im Wort *sicher*, und darin, dass ein Transfer nicht rückgängig gemacht werden kann. Unser [Leitfaden zu Transferpartnern](/de/blog/transfer-partners-explained-guide) nennt die Regel, auf der die ganze Praxis beruht: Bestätigen Sie, was Sie buchen, bevor Sie etwas bewegen, denn Punkte, die im falschen Programm landen, kommen nicht zurück. Eine Frist setzt diese Regel nicht außer Kraft. Sie lässt es nur so wirken.
 
 ## Die Abwertung, die niemand daneben stellt
 
@@ -76,13 +76,13 @@ Wenn Sie regelmäßig bei Hyatt übernachten, behält ein Reserve-Konto 1:1, und
 
 Wer Bilt-Mitglied ist, hat keine Karte, in die er wechseln, und keinen Status, dem er nachjagen kann. Das Datum gilt für alle.
 
-Und wenn das Ergebnis lautet, dass Hyatt nicht mehr die selbstverständliche Heimat Ihrer Punkte ist, dann ist das ein legitimes Ergebnis. Punkte lassen sich auch über ein Reiseportal wie Bargeld ausgeben, meist die schwächere Option, aber nicht immer, was wir in [Reiseportal oder Transferpartner](/blog/travel-portal-vs-transfer-partners) ehrlich verglichen haben.
+Und wenn das Ergebnis lautet, dass Hyatt nicht mehr die selbstverständliche Heimat Ihrer Punkte ist, dann ist das ein legitimes Ergebnis. Punkte lassen sich auch über ein Reiseportal wie Bargeld ausgeben, meist die schwächere Option, aber nicht immer, was wir in [Reiseportal oder Transferpartner](/de/blog/travel-portal-vs-transfer-partners) ehrlich verglichen haben.
 
 ## Wo ein Spezialist ins Spiel kommt
 
 Alles oben Genannte ist eine Entscheidung mit einem Datum daran. Die echte Fassung enthält mehr: welches Ihrer Guthaben betroffen ist, was jedes davon in den Programmen wert ist, die Sie tatsächlich nutzen würden, ob der Aufenthalt oder der Flug, den Sie wollen, zu einem geprüften Preis buchbar ist, und ob ein Transfer jetzt für Ihre Reise wirklich besser ist als später, und nicht nur im Allgemeinen.
 
-Das ist die Arbeit, die wir von Hand machen. Ein Spezialist sieht sich an, was Sie halten, prüft, was wirklich buchbar ist, und sagt, was wann zu bewegen ist, damit Punkte einmal reisen, in die richtige Richtung und gegen etwas Bestätigtes. [So funktioniert es](/how-it-works) beschreibt den Ablauf, [Preise](/pricing) zeigt die Kosten. Wenn Punkte für Sie neu sind, deckt der [Grundlagenleitfaden](/blog/how-to-fly-for-free-with-credit-card-points) zuerst die Basis ab.
+Das ist die Arbeit, die wir von Hand machen. Ein Spezialist sieht sich an, was Sie halten, prüft, was wirklich buchbar ist, und sagt, was wann zu bewegen ist, damit Punkte einmal reisen, in die richtige Richtung und gegen etwas Bestätigtes. [So funktioniert es](/de/how-it-works) beschreibt den Ablauf, [Preise](/de/pricing) zeigt die Kosten. Wenn Punkte für Sie neu sind, deckt der [Grundlagenleitfaden](/de/blog/how-to-fly-for-free-with-credit-card-points) zuerst die Basis ab.
 
 ## Häufig gestellte Fragen
 
@@ -104,4 +104,4 @@ Hyatt bleibt die höchstbewertete der großen Hotelwährungen, und jede Stelle, 
 
 ## Starten Sie Ihre Suche
 
-Wenn Sie Chase- oder Bilt-Punkte halten und auf ein Datum im Kalender blicken, ist die nützliche Frage nicht, ob Sie ihm zuvorkommen, sondern was Sie tatsächlich buchen würden. [Starten Sie Ihre Suche](/individual): Sagen Sie uns, was Sie halten und wohin Sie möchten, und ein Spezialist sagt Ihnen, was sich zu bewegen lohnt, was sich zu behalten lohnt und was es in beiden Fällen kostet.
+Wenn Sie Chase- oder Bilt-Punkte halten und auf ein Datum im Kalender blicken, ist die nützliche Frage nicht, ob Sie ihm zuvorkommen, sondern was Sie tatsächlich buchen würden. [Starten Sie Ihre Suche](/de/individual): Sagen Sie uns, was Sie halten und wohin Sie möchten, und ein Spezialist sagt Ihnen, was sich zu bewegen lohnt, was sich zu behalten lohnt und was es in beiden Fällen kostet.

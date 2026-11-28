@@ -24,7 +24,7 @@ Das Angebot sind 25 Prozent Rabatt auf den Einstiegspreis von Flying Blue, womit
 
 Zwei Details gehen in der Schlagzeile unter. Erstens die Fluggesellschaft. Das Angebot nach New York ist ein Air-France-Angebot, der Flug läuft also in der Praxis über Paris. Eine eigene Business-Aktion von Amsterdam nach New York gibt es diesen Monat nicht. Die Aktion schließt allerdings einen Anschlussflug innerhalb Europas an beiden Enden ein, sodass ein Abflug ab Amsterdam denselben Preis über einen Anschluss in Paris auf Air-France-Flügen erreicht.
 
-Zweitens das Wort „ab“. Flying Blue bezeichnet den Aktionspreis als niedrigsten angezeigten Preis, vorbehaltlich der Verfügbarkeit. An einem Datum ohne Platz in der günstigsten Buchungsklasse ist der Preis schlicht höher. Die Aktion schafft keine Plätze. Sie verbilligt die, die ohnehin in der günstigsten Klasse liegen, und genau dort treiben [Phantomplätze](/blog/phantom-award-space-why-seats-vanish) ihr Unwesen.
+Zweitens das Wort „ab“. Flying Blue bezeichnet den Aktionspreis als niedrigsten angezeigten Preis, vorbehaltlich der Verfügbarkeit. An einem Datum ohne Platz in der günstigsten Buchungsklasse ist der Preis schlicht höher. Die Aktion schafft keine Plätze. Sie verbilligt die, die ohnehin in der günstigsten Klasse liegen, und genau dort treiben [Phantomplätze](/de/blog/phantom-award-space-why-seats-vanish) ihr Unwesen.
 
 Andere US-Städte stehen diesen Monat mit 18.750 Meilen in Economy auf der Liste. New York ist die einzige mit einem Business-Preis von 45.000.
 
@@ -56,7 +56,7 @@ Capital One überträgt standardmäßig 1:1 zu Flying Blue. Bis zum 30. November
 
 Achten Sie auf die Richtung der Rechnung. Der Bonus teilt, er multipliziert nicht: 45.000 geteilt durch 1,2 ergibt 37.500, nicht 54.000. Und die Economy-Aktionen gehen überhaupt nicht glatt auf. Ein Prämienticket über 18.750 Meilen entspricht 15.625 Capital-One-Meilen, was kein Vielfaches von 100 ist, Sie würden also 15.700 senden und den Rest liegen lassen. Jeder Aktionspreis, für den sich ein Transfer lohnt, sollte sich glatt durch 120 teilen lassen.
 
-Boni von Capital One zu Flying Blue sind selten, und 20 Prozent liegen am unteren Rand dessen, was solche Boni üblicherweise bieten. Wenn Sie auch Amex, Chase, Citi oder Bilt halten, prüfen Sie vorher, ob dort gerade etwas Besseres läuft. Unser [Leitfaden zu Transferpartnern](/blog/transfer-partners-explained-guide) erklärt die Mechanik.
+Boni von Capital One zu Flying Blue sind selten, und 20 Prozent liegen am unteren Rand dessen, was solche Boni üblicherweise bieten. Wenn Sie auch Amex, Chase, Citi oder Bilt halten, prüfen Sie vorher, ob dort gerade etwas Besseres läuft. Unser [Leitfaden zu Transferpartnern](/de/blog/transfer-partners-explained-guide) erklärt die Mechanik.
 
 ## Der Haken ist das Bargeld
 
@@ -64,7 +64,7 @@ Meilen decken weder Steuern noch Zuschläge der Fluggesellschaft, und Air France
 
 Gut belegt ist die Größenordnung. Für Abflüge aus Europa wurden im vergangenen Jahr pro Strecke in Business ungefähr 380 bis 490 $ berichtet, und ein Reisender dokumentierte im August 2026 rund 455 $ für ein Prämienticket ab Europa. Die Gebühren sind im Lauf des Jahres 2026 gestiegen, ältere Zahlen sind also eher Untergrenze als Angebot.
 
-Nützlich ist die Asymmetrie. Für dieselbe Kabine ab New York wurden eher rund 240 $ berichtet. Auf dieser Strecke steckt der Unterschied in der Richtung, nicht in den Meilen. Wenn Sie hin und zurück buchen und wählen können, welche Hälfte auf Meilen läuft, ist diese Differenz mehr wert als der Aktionsrabatt selbst. Unser Beitrag zu [Treibstoffzuschlägen](/blog/avoid-fuel-surcharges-award-flights) erklärt, warum manche Programme sie weitergeben und andere nicht.
+Nützlich ist die Asymmetrie. Für dieselbe Kabine ab New York wurden eher rund 240 $ berichtet. Auf dieser Strecke steckt der Unterschied in der Richtung, nicht in den Meilen. Wenn Sie hin und zurück buchen und wählen können, welche Hälfte auf Meilen läuft, ist diese Differenz mehr wert als der Aktionsrabatt selbst. Unser Beitrag zu [Treibstoffzuschlägen](/de/blog/avoid-fuel-surcharges-award-flights) erklärt, warum manche Programme sie weitergeben und andere nicht.
 
 ## Light heißt Light
 
@@ -84,7 +84,7 @@ Jeder Transfer ist zudem endgültig. Zurück zu Capital One führt kein Weg. Die
 
 Eine Aktionsliste nennt einen Preis. Sie sagt nicht, ob der Platz an Ihren Daten existiert, ob der Anschluss ab Amsterdam genauso bepreist wird wie der Abflug ab Paris, und wie hoch der Zuschlag tatsächlich ausfällt, bis Sie tief in einer Buchung stecken. Diese Fragen entscheiden, ob das für Sie ein guter Deal ist, und dafür braucht es einen Menschen, der echte Suchen ausführt, keine Tabelle.
 
-Genau das ist unsere Arbeit: Daten von Hand prüfen, beide Tarife bepreisen, das Bargeld in beide Richtungen vergleichen und Ihnen sagen, wenn die Antwort lautet, dass Sie nicht übertragen sollten. Sehen Sie sich [So funktioniert es](/how-it-works) an, wenn jemand das für Sie übernehmen soll, oder beginnen Sie mit den Grundlagen in unserem [Leitfaden zum Fliegen mit Kreditkartenpunkten](/blog/how-to-fly-for-free-with-credit-card-points).
+Genau das ist unsere Arbeit: Daten von Hand prüfen, beide Tarife bepreisen, das Bargeld in beide Richtungen vergleichen und Ihnen sagen, wenn die Antwort lautet, dass Sie nicht übertragen sollten. Sehen Sie sich [So funktioniert es](/de/how-it-works) an, wenn jemand das für Sie übernehmen soll, oder beginnen Sie mit den Grundlagen in unserem [Leitfaden zum Fliegen mit Kreditkartenpunkten](/de/blog/how-to-fly-for-free-with-credit-card-points).
 
 ## Häufig gestellte Fragen
 
@@ -106,4 +106,4 @@ Nicht als eigenes Angebot von Amsterdam nach New York. Die Business-Aktion nach 
 
 ## Starten Sie Ihre Suche
 
-Wenn Sie das an Ihren tatsächlichen Daten prüfen lassen möchten, mit Zuschlag und Tarifart vor der ersten übertragenen Meile, [sagen Sie uns, wohin Sie wollen](/individual).
+Wenn Sie das an Ihren tatsächlichen Daten prüfen lassen möchten, mit Zuschlag und Tarifart vor der ersten übertragenen Meile, [sagen Sie uns, wohin Sie wollen](/de/individual).
