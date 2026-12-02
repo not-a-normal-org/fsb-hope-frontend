@@ -872,6 +872,12 @@ const de: Messages = {
       next: 'Nächster',
       notFound: 'Nicht gefunden',
       englishOnly: 'Dieser Beitrag ist bisher nur auf Englisch verfügbar.',
+      preview: {
+        label: 'Vorschau.',
+        draft: 'Dieser Beitrag ist ein unveröffentlichter Entwurf. Nur angemeldete Redakteure sehen ihn.',
+        latest: 'Sie sehen die zuletzt gespeicherte Fassung mit unveröffentlichten Änderungen. Nur angemeldete Redakteure sehen sie.',
+        exit: 'Vorschau beenden',
+      },
     },
     category: {
       filedUnder: 'Alles, was wir unter {name} abgelegt haben.',

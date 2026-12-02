@@ -10,6 +10,7 @@ import NavBar from '@/components/site/NavBar';
 import Footer from '@/components/site/Footer';
 import { getPayloadClient } from '@/lib/payload';
 import { hasTranslation } from '@/lib/cms-locale.server';
+import { canSeeDrafts } from '@/lib/preview.server';
 import { mediaPublicUrl, readingMinutes, wordCount, extractFaq, toBlogCard, type BlogCard } from '@/lib/blog';
 import { RelatedSidebar, RelatedInline, PostNav } from './post-parts';
 import { articleConverters } from './rich-text';
@@ -29,6 +30,9 @@ import { fmt, formatDate } from '@/i18n/format';
 
 /**
  * /blog/[slug] — a single PUBLISHED post from Payload (drafts stay private).
+ * Preview: a signed-in editor arriving from the CMS Preview button (draft mode,
+ * src/lib/preview.server.ts) gets the latest saved version instead, with a
+ * banner and noindex. Everyone else, draft-mode cookie or not, gets the published post.
  * Byline is always "Saver Miles Team" (collection default; never a real name —
  * docs/plans/00). Full SEO: canonical, Open Graph (article), Twitter card, and
  * a BlogPosting JSON-LD block.
@@ -51,11 +55,17 @@ type Params = { params: Promise<{ lang: string; slug: string }> };
 const getPost = cache(async (slug: string, locale: Locale) => {
   try {
     const payload = await getPayloadClient();
+    // Editors previewing from the CMS read the latest saved version (draft: true),
+    // whatever its status; everyone else reads only the published post.
+    const preview = await canSeeDrafts();
     const read = async (l: Locale) =>
       (
         await payload.find({
           collection: 'posts',
-          where: { and: [{ slug: { equals: slug } }, { _status: { equals: 'published' } }] },
+          where: preview
+            ? { slug: { equals: slug } }
+            : { and: [{ slug: { equals: slug } }, { _status: { equals: 'published' } }] },
+          draft: preview,
           limit: 1,
           depth: 1, // populate coverImage + category + meta.image
           locale: l,
@@ -64,9 +74,9 @@ const getPost = cache(async (slug: string, locale: Locale) => {
     const post = await read(locale);
     if (!post) return null;
     const hasGerman = await hasTranslation('posts', post.id, 'de');
-    if (locale === 'en' || hasGerman) return { post, shown: locale, hasGerman };
+    if (locale === 'en' || hasGerman) return { post, shown: locale, hasGerman, preview };
     const english = await read('en');
-    return english ? { post: english, shown: 'en' as Locale, hasGerman } : null;
+    return english ? { post: english, shown: 'en' as Locale, hasGerman, preview } : null;
   } catch {
     return null;
   }
@@ -115,7 +125,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const [locale, { slug }] = await Promise.all([resolveLocale(params), params]);
   const loaded = await getPost(slug, locale);
   if (!loaded) return { title: getMessages(locale).blog.post.notFound, robots: 'noindex' };
-  const { post, shown, hasGerman } = loaded;
+  const { post, shown, hasGerman, preview } = loaded;
 
   // Canonical and hreflang follow the language actually shown: an untranslated
   // German URL points at the English post, and German hreflang appears only once
@@ -145,8 +155,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       images: [{ url: image, width: 1200, height: 630 }],
     },
     twitter: { card: 'summary_large_image', title, description, images: [image] },
-    // Opt blog content into indexing over the site-wide default.
-    robots,
+    // Opt blog content into indexing over the site-wide default. A preview is
+    // never indexed: it can show text that isn't published yet.
+    robots: preview ? { index: false, follow: false } : robots,
   };
 }
 
@@ -154,7 +165,7 @@ export default async function BlogPostPage({ params }: Params) {
   const [locale, { slug }] = await Promise.all([resolveLocale(params), params]);
   const [loaded, pool] = await Promise.all([getPost(slug, locale), getPostPool(locale)]);
   if (!loaded) notFound();
-  const { post, shown } = loaded;
+  const { post, shown, preview } = loaded;
   // The article's own language; the page chrome stays in the URL's language.
   const articleLang = shown !== locale ? shown : undefined;
 
@@ -214,6 +225,25 @@ export default async function BlogPostPage({ params }: Params) {
           }`}
         >
           <article className="min-w-0 max-w-2xl" lang={articleLang}>
+            {preview && (
+              <div
+                lang={locale}
+                role="status"
+                className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-accent px-3.5 py-2.5 text-sm text-ink"
+                style={{ background: 'var(--sm-glass-bg)' }}
+              >
+                <span>
+                  <strong>{m.preview.label}</strong>{' '}
+                  {post._status === 'draft' ? m.preview.draft : m.preview.latest}
+                </span>
+                <a
+                  href={`/api/preview/exit?to=${encodeURIComponent(localizePath(locale, `/blog/${post.slug}`))}`}
+                  className="font-medium text-accent underline underline-offset-4 transition-colors hover:text-ink"
+                >
+                  {m.preview.exit}
+                </a>
+              </div>
+            )}
             {articleLang && (
               <p
                 lang={locale}
