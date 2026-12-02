@@ -2,6 +2,7 @@ import type { CollectionConfig } from 'payload';
 
 import { notifyIndexNow } from '@/lib/indexnow';
 import { withPublishedAt } from '@/lib/post-published-at';
+import { previewUrl } from '@/lib/preview-url';
 
 import { contentAccess, publishedOrEditor } from './access';
 
@@ -32,6 +33,10 @@ export const Posts: CollectionConfig = {
   admin: {
     useAsTitle: 'title',
     defaultColumns: ['title', 'slug', '_status', 'publishedAt'],
+    // The editor's Preview button: opens the post with its latest saved draft
+    // (src/lib/preview.server.ts). Hidden until the post has a slug.
+    preview: (doc, { locale }) =>
+      typeof doc.slug === 'string' && doc.slug ? previewUrl(doc.slug, locale) : null,
   },
   versions: {
     drafts: { autosave: true },

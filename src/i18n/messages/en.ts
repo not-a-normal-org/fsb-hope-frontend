@@ -917,6 +917,13 @@ const en = {
       notFound: 'Not found',
       /** Shown above an English post on a German URL until it is translated. */
       englishOnly: 'This post is only available in English for now.',
+      /** Banner on a post opened from the CMS Preview button (signed-in editors only). */
+      preview: {
+        label: 'Preview.',
+        draft: 'This post is an unpublished draft. Only signed-in editors can see it.',
+        latest: 'You are seeing the latest saved version, including unpublished edits. Only signed-in editors can see it.',
+        exit: 'Exit preview',
+      },
     },
     /** Tailored hero copy for the categories the nav links to; others use their name. */
     category: {

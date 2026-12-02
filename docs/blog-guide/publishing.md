@@ -90,6 +90,10 @@ Two things to know:
 
 - **Re-running without `SEED_DRAFT` publishes the draft.** That is the intended second path, and it
   is what you want when you have also edited the markdown since staging.
+- **Preview before publishing.** Open the post in `/cms` and press **Preview**: it opens the post on the
+  site with its latest saved version and a "Preview" banner, visible only to signed-in editors and never
+  indexed. "Exit preview" on the banner turns it off. Works for new drafts and for unpublished edits to a
+  live post.
 - **A draft has no date until it goes live.** The seed leaves `publishedAt` empty on a `SEED_DRAFT`
   create, and the Posts `beforeChange` hook stamps it the first time the post is published, whether
   from `/cms` or by re-running the seed. Set a date in `/cms` only to backdate on purpose.

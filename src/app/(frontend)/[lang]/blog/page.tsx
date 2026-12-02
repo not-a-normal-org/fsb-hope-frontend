@@ -17,8 +17,8 @@ import BlogIndex from './BlogIndex';
  * each post to a small card shape and hands it to the client grid, which owns
  * search + category filtering.
  *
- * TODO (pre-launch): filter to `publishedAt <= now` for the public. Behind the
- * construction wall it's fine to show everything so authors can preview drafts.
+ * Lists published posts only. Editors preview a draft from the post's Preview
+ * button in /cms, which opens the post page in draft mode (src/lib/preview.server.ts).
  */
 export const dynamic = 'force-dynamic';
 
