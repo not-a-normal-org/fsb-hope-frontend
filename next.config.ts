@@ -10,6 +10,17 @@ const nextConfig: NextConfig = {
     // 256px logo: 5.5 KB vs 11 KB WebP) and smaller on the blog covers; its slower
     // first encode is paid once per rendition, then cached.
     formats: ['image/avif', 'image/webp'],
+    // Each optimizer resize counts against Vercel's monthly image transformations
+    // (5,000 on Hobby), and a cached result that expires is re-made and counted
+    // again. CMS images and the logo bypass the optimizer (CmsImage, Logo); this
+    // keeps anything else that uses it cached for 31 days instead of 4 hours.
+    minimumCacheTTL: 2678400,
+    // The srcset widths next/image offers, matched to the copies Payload stores
+    // (thumbnail 400, card 768, wide 1600; 3840 stands for the original), so each
+    // srcset label is the real width of the file CmsImage maps it to and the
+    // browser never takes the full-size original when 1600px is enough.
+    deviceSizes: [400, 768, 1600, 3840],
+    imageSizes: [],
     // Cover images are served from the public Supabase Storage bucket (not
     // Payload's wall-gated /cms-api/media route), so next/image needs the host.
     remotePatterns: [

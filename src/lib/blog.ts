@@ -101,12 +101,43 @@ export type BlogCard = {
   publishedAt: string | null;
   readingMinutes: number;
   /** `url` feeds the 3-up grid (768w render); `wideUrl` the larger featured card. */
-  cover: { url: string; wideUrl: string; alt: string } | null;
+  cover: { url: string; wideUrl: string; renditions: Rendition[]; alt: string } | null;
   category: { name: string; slug: string } | null;
 };
 
-type MediaSize = { filename?: string };
-type MediaDoc = { alt?: string; filename?: string; sizes?: { card?: MediaSize; wide?: MediaSize } };
+type MediaSize = { filename?: string | null; width?: number | null };
+type MediaDoc = {
+  alt?: string;
+  filename?: string | null;
+  width?: number | null;
+  sizes?: { thumbnail?: MediaSize; card?: MediaSize; wide?: MediaSize } | null;
+};
+
+/** One stored copy of a CMS image: its public URL and pixel width. */
+export type Rendition = { url: string; width: number };
+
+/**
+ * The resized copies Payload made of an upload (thumbnail 400, card 768, wide
+ * 1600; never enlarged, so a small upload has fewer) plus the original, as
+ * public URLs. CmsImage serves these instead of Vercel's image optimizer. The
+ * cropped `og` size is left out: its framing differs from the page's.
+ */
+type RenditionSource = {
+  filename?: string | null;
+  width?: number | null;
+  sizes?: { thumbnail?: MediaSize | null; card?: MediaSize | null; wide?: MediaSize | null } | null;
+};
+
+export function mediaRenditions(media?: RenditionSource | null): Rendition[] {
+  if (!media) return [];
+  const copies = [media.sizes?.thumbnail, media.sizes?.card, media.sizes?.wide, media];
+  const out: Rendition[] = [];
+  for (const c of copies) {
+    const url = mediaPublicUrl(c?.filename);
+    if (url && c?.width && !out.some((r) => r.width === c.width)) out.push({ url, width: c.width });
+  }
+  return out;
+}
 type CategoryDoc = { name?: string; slug?: string };
 type PostDoc = {
   id: string | number;
@@ -142,7 +173,12 @@ export function toBlogCard(doc: PostDoc): BlogCard {
     publishedAt: (doc.publishedAt as string | undefined) ?? null,
     readingMinutes: readingMinutes(doc.content),
     cover: coverUrl
-      ? { url: coverUrl, wideUrl: wideUrl ?? coverUrl, alt: media?.alt || String(doc.title ?? '') }
+      ? {
+          url: coverUrl,
+          wideUrl: wideUrl ?? coverUrl,
+          renditions: mediaRenditions(media),
+          alt: media?.alt || String(doc.title ?? ''),
+        }
       : null,
     category: cat?.name && cat?.slug ? { name: cat.name, slug: cat.slug } : null,
   };

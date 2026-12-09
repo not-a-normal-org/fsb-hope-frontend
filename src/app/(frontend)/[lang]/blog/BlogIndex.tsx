@@ -1,12 +1,12 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { Search, Clock, ArrowUpRight } from 'lucide-react';
 
 import Link from '@/components/system/LocaleLink';
 import AmbientBackground from '@/components/system/AmbientBackground';
+import CmsImage from '@/components/site/CmsImage';
 import { entrance } from '@/lib/animations';
 import type { BlogCard } from '@/lib/blog';
 import { fmt, formatDate, plural } from '@/i18n/format';
@@ -226,8 +226,8 @@ function FeaturedCard({ post, m }: { post: BlogCard; m: IndexMessages }) {
       >
         <div className="relative aspect-[16/10] overflow-hidden md:aspect-auto md:min-h-[340px]">
           {post.cover ? (
-            <Image
-              src={post.cover.wideUrl}
+            <CmsImage
+              renditions={post.cover.renditions}
               alt={post.cover.alt}
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -279,8 +279,8 @@ function PostCard({ post, m }: { post: BlogCard; m: IndexMessages }) {
       >
         <div className="relative aspect-[16/10] overflow-hidden">
           {post.cover ? (
-            <Image
-              src={post.cover.url}
+            <CmsImage
+              renditions={post.cover.renditions}
               alt={post.cover.alt}
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
