@@ -1,7 +1,7 @@
-import Image from 'next/image';
 import { ArrowLeft, ArrowRight, Clock } from 'lucide-react';
 
 import Link from '@/components/system/LocaleLink';
+import CmsImage from '@/components/site/CmsImage';
 import type { BlogCard } from '@/lib/blog';
 import type { Locale } from '@/i18n/config';
 import { fmt, formatDate } from '@/i18n/format';
@@ -28,8 +28,8 @@ function RelatedItem({ post, labels }: { post: BlogCard; labels: Labels }) {
         style={{ background: 'var(--sm-bg-gradient)', border: '1px solid var(--sm-glass-border)' }}
       >
         {post.cover ? (
-          <Image
-            src={post.cover.url}
+          <CmsImage
+            renditions={post.cover.renditions}
             alt={post.cover.alt}
             fill
             sizes="64px"

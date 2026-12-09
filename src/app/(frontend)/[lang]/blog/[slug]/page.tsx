@@ -1,17 +1,17 @@
 import type { Metadata } from 'next';
 import { cache } from 'react';
-import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { RichText } from '@payloadcms/richtext-lexical/react';
 import type { SerializedEditorState } from '@payloadcms/richtext-lexical/lexical';
 
 import Link from '@/components/system/LocaleLink';
+import CmsImage from '@/components/site/CmsImage';
 import NavBar from '@/components/site/NavBar';
 import Footer from '@/components/site/Footer';
 import { getPayloadClient } from '@/lib/payload';
 import { hasTranslation } from '@/lib/cms-locale.server';
 import { canSeeDrafts } from '@/lib/preview.server';
-import { mediaPublicUrl, readingMinutes, wordCount, extractFaq, toBlogCard, type BlogCard } from '@/lib/blog';
+import { mediaPublicUrl, mediaRenditions, readingMinutes, wordCount, extractFaq, toBlogCard, type BlogCard } from '@/lib/blog';
 import { RelatedSidebar, RelatedInline, PostNav } from './post-parts';
 import { articleConverters } from './rich-text';
 import {
@@ -176,6 +176,7 @@ export default async function BlogPostPage({ params }: Params) {
     : null;
 
   const cover = typeof post.coverImage === 'object' && post.coverImage ? post.coverImage : null;
+  const coverRenditions = mediaRenditions(cover);
   const category = typeof post.category === 'object' && post.category ? post.category : null;
   const catSlug = (category as { slug?: string } | null)?.slug;
   const { related, prev, next } = postContext(pool, String(post.slug), catSlug);
@@ -269,13 +270,14 @@ export default async function BlogPostPage({ params }: Params) {
               )}
             </header>
 
-            {(mediaPublicUrl(cover?.filename) ?? cover?.url) && (
+            {coverRenditions.length > 0 && (
               <div className="mt-10 overflow-hidden rounded-2xl" style={{ border: '1px solid var(--sm-glass-border)' }}>
-                <Image
-                  src={(mediaPublicUrl(cover?.filename) ?? cover?.url) as string}
+                <CmsImage
+                  renditions={coverRenditions}
                   alt={cover?.alt || post.title}
                   width={cover?.width || 1200}
                   height={cover?.height || 675}
+                  sizes="(min-width: 720px) 672px, 100vw"
                   className="h-auto w-full"
                 />
               </div>
