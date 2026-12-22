@@ -8,9 +8,14 @@ import { getPayloadClient } from '@/lib/payload';
  * Auto-generated, branded Open Graph image for a post — 1200×630, the post
  * title on the Saver Miles dark-blue look. Used as the default social preview;
  * a per-post `meta.image` override (SEO plugin) takes precedence in the page's
- * metadata. Dynamic (queries the CMS for the title).
+ * metadata. Built on first request and cached for a day, refreshed at once
+ * when a post is saved (lib/revalidate-blog.ts).
  */
-export const dynamic = 'force-dynamic';
+export const revalidate = 86400;
+
+export function generateStaticParams() {
+  return [];
+}
 const SIZE = { width: 1200, height: 630 };
 
 export async function GET(
@@ -29,6 +34,7 @@ export async function GET(
       limit: 1,
       depth: 0,
       locale: hasLocale(lang) ? lang : 'en', // falls back to the English title
+      select: { title: true },
     });
     if (docs[0]?.title) title = String(docs[0].title);
   } catch {

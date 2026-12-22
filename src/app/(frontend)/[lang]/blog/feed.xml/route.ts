@@ -1,4 +1,4 @@
-import { LOCALE_TAGS, hasLocale, localizePath } from '@/i18n/config';
+import { LOCALES, LOCALE_TAGS, hasLocale, localizePath } from '@/i18n/config';
 import { getMessages } from '@/i18n/get-messages';
 import { getPayloadClient } from '@/lib/payload';
 import { absoluteUrl } from '@/lib/seo';
@@ -11,7 +11,14 @@ import { SITE_NAME } from '@/lib/constants';
  * and excerpts in that language (English where a post isn't translated yet), and
  * links to that language's post URLs.
  */
-export const dynamic = 'force-dynamic';
+// Prebuilt per language and regenerated hourly, refreshed at once on a /cms
+// save (lib/revalidate-blog.ts): feed readers poll often, and each render read
+// every post from Supabase.
+export const revalidate = 3600;
+
+export function generateStaticParams() {
+  return LOCALES.map((lang) => ({ lang }));
+}
 
 type PostRow = {
   title?: string;
@@ -39,6 +46,8 @@ export async function GET(_req: Request, { params }: { params: Promise<{ lang: s
       limit: 100,
       depth: 1,
       locale: lang, // untranslated posts fall back to English
+      // Only what the feed prints; never the post bodies.
+      select: { title: true, slug: true, excerpt: true, publishedAt: true, updatedAt: true, category: true },
     });
     posts = res.docs as PostRow[];
   } catch {

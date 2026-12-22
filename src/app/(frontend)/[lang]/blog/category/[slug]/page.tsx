@@ -5,13 +5,14 @@ import NavBar from '@/components/site/NavBar';
 import Footer from '@/components/site/Footer';
 import PageHero from '@/components/site/PageHero';
 import { getPayloadClient } from '@/lib/payload';
-import { toBlogCard, type BlogCard } from '@/lib/blog';
+import type { BlogCard } from '@/lib/blog';
 import { absoluteUrl, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { getMessages, resolveLocale } from '@/i18n/get-messages';
 import { fmt } from '@/i18n/format';
 import { localizePath, type Locale } from '@/i18n/config';
 import { SITE_URL } from '@/lib/constants';
 import BlogIndex from '../../BlogIndex';
+import { getPublishedCards } from '@/lib/blog-data.server';
 
 /**
  * /blog/category/[slug] — published posts filed under one category, reusing the
@@ -23,7 +24,17 @@ import BlogIndex from '../../BlogIndex';
  * (guides/deals) renders its hero + a graceful empty state even when the CMS has
  * no such category yet. Only a slug with neither a category doc nor tailored copy 404s.
  */
-export const dynamic = 'force-dynamic';
+// Prebuilt and regenerated every five minutes (ISR), and refreshed at once when
+// a post or category is saved in /cms (lib/revalidate-blog.ts). Rendered per
+// request, every view pulled the posts from Supabase and blew through the Free
+// plan's egress.
+export const revalidate = 300;
+
+/** No category is built at deploy (the build stays DB-independent); each is
+ *  built on its first visit and then served from the cache. */
+export async function generateStaticParams() {
+  return [];
+}
 
 /** Tailored hero copy (`blog.category` in the dictionaries) for the marquee
  *  categories; others fall back to the CMS name. */
@@ -59,20 +70,9 @@ async function getCategory(slug: string, locale: Locale): Promise<CategoryDoc | 
   }
 }
 
-async function getPosts(categoryId: string | number, locale: Locale): Promise<BlogCard[]> {
+async function getPosts(categorySlug: string, locale: Locale): Promise<BlogCard[]> {
   try {
-    const payload = await getPayloadClient();
-    const { docs } = await payload.find({
-      collection: 'posts',
-      where: {
-        and: [{ _status: { equals: 'published' } }, { category: { equals: categoryId } }],
-      },
-      sort: '-publishedAt',
-      limit: 100,
-      depth: 1,
-      locale, // untranslated posts fall back to English
-    });
-    return docs.map(toBlogCard);
+    return (await getPublishedCards(locale)).filter((c) => c.category?.slug === categorySlug);
   } catch {
     return [];
   }
@@ -102,7 +102,7 @@ export default async function CategoryPage({ params }: Params) {
   // Guides/Deals (tailored copy) always render, empty state and all, so the nav links live.
   if (!category && !copy) notFound();
 
-  const posts = category ? await getPosts(category.id, locale) : [];
+  const posts = category ? await getPosts(category.slug, locale) : [];
 
   const crumbs = [
     { name: blog.home, url: locale === 'en' ? SITE_URL : absoluteUrl(localizePath(locale, '/')) },

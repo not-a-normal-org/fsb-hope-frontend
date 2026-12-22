@@ -9,10 +9,11 @@ import { absoluteUrl } from '@/lib/seo';
  * category (from Payload). If the database can't be reached it still emits the
  * static routes.
  *
- * Prebuilt and regenerated hourly (ISR), like /llms.txt, instead of rendered per
- * request: the dynamic version took 1.4 s and missed the CDN every time, and a
- * slow sitemap is one crawlers and audit tools give up on. A new post is listed
- * within the hour (IndexNow already pings Bing the moment it is published).
+ * Prebuilt (ISR), like /llms.txt, instead of rendered per request: the dynamic
+ * version took 1.4 s and missed the CDN every time, and a slow sitemap is one
+ * crawlers and audit tools give up on. A /cms save refreshes it at once
+ * (lib/revalidate-blog.ts); otherwise it regenerates daily (IndexNow already
+ * pings Bing the moment a post is published).
  *
  * `lastModified` is only given where it is true: a post's own `updatedAt`, and
  * for /blog and each category the newest post in it. The marketing and legal
@@ -25,7 +26,7 @@ import { absoluteUrl } from '@/lib/seo';
  * post gets its German entry only once it has a German title and body.
  */
 export const dynamic = 'force-static';
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const STATIC_PATHS = [
   '/',
@@ -79,6 +80,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         sort: '-publishedAt',
         limit: 1000,
         depth: 0,
+        select: { slug: true, updatedAt: true, category: true }, // never the post bodies
       }),
       payload.find({ collection: 'categories', limit: 1000, depth: 0 }),
       DE_LIVE ? translatedPostSlugs('de') : Promise.resolve(new Set<string>()),

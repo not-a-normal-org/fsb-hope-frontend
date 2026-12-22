@@ -3,13 +3,13 @@ import type { Metadata } from 'next';
 import NavBar from '@/components/site/NavBar';
 import Footer from '@/components/site/Footer';
 import PageHero from '@/components/site/PageHero';
-import { getPayloadClient } from '@/lib/payload';
-import { toBlogCard, type BlogCard } from '@/lib/blog';
+import type { BlogCard } from '@/lib/blog';
 import { absoluteUrl, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { getMessages, resolveLocale, type LangParams } from '@/i18n/get-messages';
 import { localizePath, type Locale } from '@/i18n/config';
 import { SITE_NAME } from '@/lib/constants';
 import BlogIndex from './BlogIndex';
+import { getPublishedCards } from '@/lib/blog-data.server';
 
 /**
  * /blog — index of published posts (docs/plans/02, 06). Dynamic: queries the
@@ -20,7 +20,11 @@ import BlogIndex from './BlogIndex';
  * Lists published posts only. Editors preview a draft from the post's Preview
  * button in /cms, which opens the post page in draft mode (src/lib/preview.server.ts).
  */
-export const dynamic = 'force-dynamic';
+// Prebuilt and regenerated every five minutes (ISR), and refreshed at once when
+// a post or category is saved in /cms (lib/revalidate-blog.ts). Rendered per
+// request, every view pulled the posts from Supabase and blew through the Free
+// plan's egress.
+export const revalidate = 300;
 
 export async function generateMetadata({ params }: { params: LangParams }): Promise<Metadata> {
   const locale = await resolveLocale(params);
@@ -39,16 +43,7 @@ export async function generateMetadata({ params }: { params: LangParams }): Prom
 // grid's own "just getting started" empty state) instead of a 500.
 async function getPosts(locale: Locale): Promise<BlogCard[]> {
   try {
-    const payload = await getPayloadClient();
-    const { docs } = await payload.find({
-      collection: 'posts',
-      where: { _status: { equals: 'published' } },
-      sort: '-publishedAt',
-      limit: 100,
-      depth: 1, // populate coverImage + category
-      locale, // untranslated posts fall back to English
-    });
-    return docs.map(toBlogCard);
+    return await getPublishedCards(locale);
   } catch {
     return [];
   }

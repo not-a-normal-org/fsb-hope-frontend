@@ -11,12 +11,14 @@ import { SITE_EMAIL, SITE_NAME } from '@/lib/constants';
  * a clean, linkable map of the site so they can find and cite our content without
  * scraping rendered HTML. Site summary + every published post + the key pages.
  *
- * Prebuilt and regenerated hourly (ISR), never rendered per request. A cold
+ * Prebuilt (ISR), never rendered per request. A cold
  * render boots Payload and took 4–5 s, and agents give up sooner: Lighthouse's
  * llms.txt audit allows 2 s, and a deploy empties the CDN cache, so the first
  * fetch after every deploy was a cold one. This makes it the one route that reads
- * the CMS at build time (lib/payload.ts); a new post appears within the hour. If
- * the database can't be reached, the file still lists the key pages.
+ * the CMS at build time (lib/payload.ts). A /cms save refreshes it at once
+ * (lib/revalidate-blog.ts); otherwise it regenerates daily, since each rebuild
+ * reads every post's body from Supabase (~3 MB, counted as egress). If the
+ * database can't be reached, the file still lists the key pages.
  *
  * Once German is live it ends with a German section: the same key pages under
  * /de with their German descriptions (from the dictionaries), and every post that
@@ -25,7 +27,7 @@ import { SITE_EMAIL, SITE_NAME } from '@/lib/constants';
  * variant.
  */
 export const dynamic = 'force-static';
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 type PostRow = {
   title?: string;
@@ -70,7 +72,14 @@ export async function GET() {
     const payload = await getPayloadClient();
     const published = { _status: { equals: 'published' } } as const;
     const [en, de] = await Promise.all([
-      payload.find({ collection: 'posts', where: published, sort: '-publishedAt', limit: 100, depth: 1 }),
+      payload.find({
+        collection: 'posts',
+        where: published,
+        sort: '-publishedAt',
+        limit: 100,
+        depth: 1,
+        select: { title: true, slug: true, excerpt: true, category: true },
+      }),
       DE_LIVE
         ? payload.find({
             collection: 'posts',
