@@ -11,7 +11,7 @@ import Footer from '@/components/site/Footer';
 import { getPayloadClient } from '@/lib/payload';
 import { hasTranslation } from '@/lib/cms-locale.server';
 import { canSeeDrafts } from '@/lib/preview.server';
-import { mediaPublicUrl, readingMinutes, wordCount, extractFaq, toBlogCard, type BlogCard } from '@/lib/blog';
+import { mediaPublicUrl, readingMinutes, wordCount, extractFaq, type BlogCard } from '@/lib/blog';
 import { RelatedSidebar, RelatedInline, PostNav } from './post-parts';
 import { articleConverters } from './rich-text';
 import {
@@ -27,6 +27,7 @@ import { SITE_URL } from '@/lib/constants';
 import { OG_LOCALES, localizePath, type Locale } from '@/i18n/config';
 import { getMessages, resolveLocale } from '@/i18n/get-messages';
 import { fmt, formatDate } from '@/i18n/format';
+import { getPublishedCards } from '@/lib/blog-data.server';
 
 /**
  * /blog/[slug] — a single PUBLISHED post from Payload (drafts stay private).
@@ -42,7 +43,19 @@ import { fmt, formatDate } from '@/i18n/format';
  * over an English body), marked lang="en" with a note, and its canonical is the
  * English URL so search engines don't index an English page as German.
  */
-export const dynamic = 'force-dynamic';
+// Prebuilt and regenerated every five minutes (ISR), and refreshed at once when
+// a post or category is saved in /cms (lib/revalidate-blog.ts). Rendered per
+// request, every view pulled the posts from Supabase and blew through the Free
+// plan's egress.
+// A CMS preview (draft mode) still renders per request: Next bypasses the cache
+// while the draft-mode cookie is set.
+export const revalidate = 300;
+
+/** No post is built at deploy (the build stays DB-independent); each is built on
+ *  its first visit and then served from the cache. */
+export async function generateStaticParams() {
+  return [];
+}
 
 type Params = { params: Promise<{ lang: string; slug: string }> };
 
@@ -88,16 +101,7 @@ const getPost = cache(async (slug: string, locale: Locale) => {
  */
 async function getPostPool(locale: Locale): Promise<BlogCard[]> {
   try {
-    const payload = await getPayloadClient();
-    const { docs } = await payload.find({
-      collection: 'posts',
-      where: { _status: { equals: 'published' } },
-      sort: '-publishedAt',
-      limit: 100,
-      depth: 1, // populate coverImage + category
-      locale, // untranslated posts fall back to English
-    });
-    return docs.map(toBlogCard);
+    return await getPublishedCards(locale);
   } catch {
     return [];
   }

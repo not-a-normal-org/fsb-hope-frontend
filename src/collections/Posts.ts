@@ -3,6 +3,7 @@ import type { CollectionConfig } from 'payload';
 import { notifyIndexNow } from '@/lib/indexnow';
 import { withPublishedAt } from '@/lib/post-published-at';
 import { previewUrl } from '@/lib/preview-url';
+import { revalidateBlog } from '@/lib/revalidate-blog';
 
 import { contentAccess, publishedOrEditor } from './access';
 
@@ -51,6 +52,10 @@ export const Posts: CollectionConfig = {
     beforeChange: [({ data, originalDoc }) => withPublishedAt(data, originalDoc)],
     afterChange: [
       async ({ doc, previousDoc }) => {
+        // Any save can change what the prebuilt blog pages show (a publish, an
+        // unpublish, an edit to a live post); drafts of unpublished posts don't,
+        // but refreshing for them is harmless.
+        revalidateBlog();
         if (doc._status === 'published' && doc.slug) {
           const paths = [`/blog/${doc.slug}`];
           if (previousDoc?.slug && previousDoc.slug !== doc.slug) paths.push(`/blog/${previousDoc.slug}`);
@@ -61,6 +66,7 @@ export const Posts: CollectionConfig = {
     ],
     afterDelete: [
       async ({ doc }) => {
+        revalidateBlog();
         if (doc._status === 'published' && doc.slug) {
           await notifyIndexNow([`/blog/${doc.slug}`], `deleted post ${doc.slug}`);
         }
